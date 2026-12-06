@@ -1,0 +1,12 @@
+
+{
+  "name": "BTC Earn AI",
+  "short_name": "BTC Earn AI",
+  "description": "Bitcoin wallet monitor and earnings tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827"
+}
