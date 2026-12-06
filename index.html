@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>BTC Earn AI</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>₿ BTC Earn AI</h1>
+<p>Bitcoin Monitor & Earnings Tracker</p>
+</header>
+<main>
+<section class="card">
+<h2>Wallet Monitor</h2>
+<label for="address">Public Bitcoin address</label>
+<input id="address" placeholder="Enter BTC address">
+<button id="monitor">Monitor Wallet</button>
+<p id="status">Not connected</p>
+<h3>Confirmed balance</h3>
+<p id="balance">0 BTC</p>
+<p id="received">Total received: 0 BTC</p>
+<p id="unconfirmed">Unconfirmed: 0 BTC</p>
+</section>
+<section class="card">
+<h2>Earnings Tracker</h2>
+<input id="source" placeholder="Earning source">
+<input id="amount" type="number" min="0" step="any" placeholder="BTC amount">
+<button id="add">Add earning record</button>
+<ul id="earnings"></ul>
+</section>
+<section class="card">
+<h2>Recent Transactions</h2>
+<ul id="transactions"></ul>
+</section>
+<section class="card">
+<h2>Security</h2>
+<p>Read-only monitoring. Never enter your recovery phrase or private key.</p>
+</section>
+</main>
+<script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+navigator.serviceWorker.register("./sw.js").catch(console.error);
+}
+</script>
+</body>
+  </html>
